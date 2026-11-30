@@ -1,32 +1,32 @@
 Architectures: amd64 arm64
 Codename: resolute
 Components: nginx
-Date: Wed, 25 Nov 2026 12:28:03 +0000
+Date: Mon, 30 Nov 2026 06:35:44 +0000
 Description: Prebuilt ngx_http_geoip2_module for nginx.org's nginx
 Label: Epartment nginx geoip2
 Origin: Epartment
 Suite: resolute
 MD5Sum:
- 8540467cec1ffc3ebe718bcd8b69e5ff              233 Release
+ 7a9727d8f2a9437b1f450e14d762dc3f              233 Release
  8ef2296f872552da4810abbf2fb9717d              758 nginx/binary-amd64/Packages
- 96af678bbf837d21c70c3917fa56cd32              511 nginx/binary-amd64/Packages.gz
+ 0c45ecc65475c536e693f5906594ac2a              511 nginx/binary-amd64/Packages.gz
  e1be6fbe2018b307ad274c0f29b537cb              758 nginx/binary-arm64/Packages
- b792fdeb654de3e8027c923a48452fb9              514 nginx/binary-arm64/Packages.gz
+ 48e4e7ab16af16812507f88a783b1719              514 nginx/binary-arm64/Packages.gz
 SHA1:
- 2bd2e0a92078c08110a70bbb013683a22ba3682c              233 Release
+ 4e58a36b20ea9f353ece2542b9d99e12a49f78a1              233 Release
  0f46813c056dd0aad2c70fe2fffaf2524ec491c8              758 nginx/binary-amd64/Packages
- b72dfc76eec984932c3edbe19e0c3475eb7b36df              511 nginx/binary-amd64/Packages.gz
+ 4636b0a1135a91c26d7e2c77dc6c1d618d7ae1b5              511 nginx/binary-amd64/Packages.gz
  734e213c1b483b34c368ce98a28f8c2dd15b15e3              758 nginx/binary-arm64/Packages
- 50c55deab5e0798741c7536a81c8066a7866593b              514 nginx/binary-arm64/Packages.gz
+ 9044066af77cc7a781c565c847e581850e21dbc6              514 nginx/binary-arm64/Packages.gz
 SHA256:
- 2b1ea0dadc1d212af896cf7694e331e536d764567929eb17afe4dab767347f91              233 Release
+ 571c3e4f2a7d4dc69d84b0fcef6190296c04a71586e9ad18b14f532efcd3f8dd              233 Release
  be0afbefef60f0cbf587cee3eb00f8048ca0e2df97b18894c93e19276925e1e9              758 nginx/binary-amd64/Packages
- 221e97a6fd7876e7a48f0e6457bdc1895ba578e9758614ddc15c69c7831c7da1              511 nginx/binary-amd64/Packages.gz
+ d7295eddbf4f642a2ce31ac12d99c78f16d6b8766fa83b78fa4b31095b34f34c              511 nginx/binary-amd64/Packages.gz
  d8acb8f4625b2c914c710f0312ad5558628fef5bf9de65bacee4acb02bf0f114              758 nginx/binary-arm64/Packages
- f8e8eca285ca3b2a0f2f1e9da44f3158651100630029b68e74c43f9bb89c8752              514 nginx/binary-arm64/Packages.gz
+ 97c9a339df403ebf7866c81283e22e7c6621884351193bb92c3ff79832b312cd              514 nginx/binary-arm64/Packages.gz
 SHA512:
- db5a336fd9262999b6c9131de9fc95c3530bd9b01c860b2ae0c6c3b76f03b831c2592a0e6676a2d0d750b2142456791d3d543588bfd2c0403ba91625be663daf              233 Release
+ cbaae427c0c795ec0b0497a5d557d09a567eaf3a9f3c1b79fda9176a3891c594609c450b65bb975a010370ffd31bfb332024d96066ccbb6c01dafe4eb9306074              233 Release
  3f9076a21683504bd59f561a7541dbd6352ab287df4028ff150a197d0e091a7eff9beeb9de506fe21ca5c1a4bdfbe7d0aa80cdf78d91c2988d0e895e2fd8e4b2              758 nginx/binary-amd64/Packages
- 7cc398bac985cbbc6506a49b9ed271bb907c274c8bd37d2b4b38eb57b684f34ad58a7937e1637cad706cf95a107a27679d64b4fedea0d769bc6baa6d0ec3f7d5              511 nginx/binary-amd64/Packages.gz
+ 831986ce059e6b263deb363df763d0ffc39019424dbd03fdc96fe5eed5f8e382d2044b14e8f879913ece7d8fde92190a6db28a59aee1501d575c27046fc8bda9              511 nginx/binary-amd64/Packages.gz
  86ef6343c64c97142734004be1c0bbb6d134c3901032fa5f3021534180a946811d9e88e01854effc7e54aac7119e6823dbc041236d3c665389e1d615385b9124              758 nginx/binary-arm64/Packages
- 7a28e507ecd488f44aba8cbf5ea0cc7db94d41d608f3fbc631ea9dcca35be2f32f7cf4df411017b890b52571159f621f09295ab6862feca86f16bd26310262ae              514 nginx/binary-arm64/Packages.gz
+ 83ef46076fca5429a6a624198444a564ba79cb85be74ab108ce241a764851de0c64cfc48146dd358e50d672b044b838f63ad19d78b8460356eb8b6c9ec29641b              514 nginx/binary-arm64/Packages.gz
