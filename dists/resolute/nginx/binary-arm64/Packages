@@ -1,18 +1,18 @@
 Package: libnginx-mod-http-geoip2
-Version: 2:1.30.8+3.4-1~resolute
+Version: 2:1.30.9+3.4-1~resolute
 Architecture: arm64
 Maintainer: epartment Ops <ops@epartment.example>
-Depends: nginx (= 1.30.8-1~resolute), libmaxminddb0
-Filename: pool/resolute/libnginx-mod-http-geoip2_1.30.8+3.4-1.resolute_arm64.deb
-Size: 38648
-MD5sum: 5ebabd68cd6f98aff4e39cf04e66b60f
-SHA1: 16601a39016dc12a8d8b72e5e235f4d36fa1ff85
-SHA256: 194bd5fc212620c51528cbd007c541c0b67987696d8b39748abaf107779b6431
+Depends: nginx (= 1.30.9-1~resolute), libmaxminddb0
+Filename: pool/resolute/libnginx-mod-http-geoip2_1.30.9+3.4-1.resolute_arm64.deb
+Size: 38658
+MD5sum: 9e6e43bf06039018156eb2a76b37d05c
+SHA1: d67a2e1b414248bb198418346c863326c7640d37
+SHA256: 1c0a9674fc65aeea911c2eec37232661db565f54345ba8569c5d940616c164ca
 Section: httpd
 Priority: optional
 Homepage: https://github.com/leev/ngx_http_geoip2_module
 Description: GeoIP2 dynamic module for nginx
  Dynamic module that uses the MaxMind GeoIP2 databases to set
  variables in nginx based on the client IP address. Built against
- nginx 1.30.8 from nginx.org for Ubuntu resolute.
+ nginx 1.30.9 from nginx.org for Ubuntu resolute.
 

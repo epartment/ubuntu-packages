@@ -1,18 +1,18 @@
 Package: libnginx-mod-http-geoip2
-Version: 2:1.30.8+3.4-1~noble
+Version: 2:1.30.9+3.4-1~noble
 Architecture: arm64
 Maintainer: epartment Ops <ops@epartment.example>
-Depends: nginx (= 1.30.8-1~noble), libmaxminddb0
-Filename: pool/noble/libnginx-mod-http-geoip2_1.30.8+3.4-1.noble_arm64.deb
-Size: 38964
-MD5sum: 55f3a3b79a6f7631d6d4e541f0fc4b89
-SHA1: f8258da91ca8fad683d6bb14f034fae58269933f
-SHA256: efed8111d52de81f25641a884252cdcba5d963ab2874f22869f6ad7b0f95afb0
+Depends: nginx (= 1.30.9-1~noble), libmaxminddb0
+Filename: pool/noble/libnginx-mod-http-geoip2_1.30.9+3.4-1.noble_arm64.deb
+Size: 38996
+MD5sum: 154b51478a60e125ac1536a05109d2be
+SHA1: de3670ea121b9746fffe3fdcb97dfd07670f3b27
+SHA256: 5d4caf1b6ac45015d86726f077c34ecebcb4bada9fedaec733525e23e5c745da
 Section: httpd
 Priority: optional
 Homepage: https://github.com/leev/ngx_http_geoip2_module
 Description: GeoIP2 dynamic module for nginx
  Dynamic module that uses the MaxMind GeoIP2 databases to set
  variables in nginx based on the client IP address. Built against
- nginx 1.30.8 from nginx.org for Ubuntu noble.
+ nginx 1.30.9 from nginx.org for Ubuntu noble.
 

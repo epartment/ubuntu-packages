@@ -1,18 +1,18 @@
 Package: libnginx-mod-http-geoip2
-Version: 2:1.30.8+3.4-1~jammy
+Version: 2:1.30.9+3.4-1~jammy
 Architecture: amd64
 Maintainer: epartment Ops <ops@epartment.example>
-Depends: nginx (= 1.30.8-1~jammy), libmaxminddb0
-Filename: pool/jammy/libnginx-mod-http-geoip2_1.30.8+3.4-1.jammy_amd64.deb
-Size: 40768
-MD5sum: 3c43e5fe19f611b58f4c660795e41d60
-SHA1: 6833eddb1f6c0829ef40d0dd00c2cf20e3f0ae8a
-SHA256: 4ef322d6b599aa75b92bbf3ca26698b7b6fa70a255ba853abc088f42be58ecef
+Depends: nginx (= 1.30.9-1~jammy), libmaxminddb0
+Filename: pool/jammy/libnginx-mod-http-geoip2_1.30.9+3.4-1.jammy_amd64.deb
+Size: 40772
+MD5sum: 9b91e002562d5eea6b92d77c3a6ceb1c
+SHA1: bc1a68733a88542754186450fbda751a1cb494f2
+SHA256: 68e5139c4702f28d7433ddc8278cae12e23c6da07c9ed1d3f0e184e61e372460
 Section: httpd
 Priority: optional
 Homepage: https://github.com/leev/ngx_http_geoip2_module
 Description: GeoIP2 dynamic module for nginx
  Dynamic module that uses the MaxMind GeoIP2 databases to set
  variables in nginx based on the client IP address. Built against
- nginx 1.30.8 from nginx.org for Ubuntu jammy.
+ nginx 1.30.9 from nginx.org for Ubuntu jammy.
 
