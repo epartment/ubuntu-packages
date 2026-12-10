@@ -16,8 +16,8 @@ on:
         type: boolean
         default: true
   schedule:
-    # Weekly check for new nginx stable releases
-    - cron: '0 6 * * 1'
+    # Daily check for new nginx stable releases
+    - cron: '0 6 * * *'
 
 jobs:
   generate-matrix:
