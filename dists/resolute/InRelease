@@ -4,39 +4,39 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: resolute
 Components: nginx
-Date: Sat, 12 Dec 2026 06:10:10 +0000
+Date: Sun, 13 Dec 2026 06:09:38 +0000
 Description: Prebuilt ngx_http_geoip2_module for nginx.org's nginx
 Label: Epartment nginx geoip2
 Origin: Epartment
 Suite: resolute
 MD5Sum:
- b8ca18933e4181856220a3e8544ebbf3              233 Release
+ c3e85fd04e79d776a822aca32222f479              233 Release
  9fe6bc192712c53ebe30f3ff527cb793              758 nginx/binary-amd64/Packages
- d9ba84d1b90366869d538edc8d0bf6a7              513 nginx/binary-amd64/Packages.gz
+ 431ed38e5176d7357653f1ddb5a07ca9              513 nginx/binary-amd64/Packages.gz
  89fa1b37a95f7f29c120559626d73e4a              758 nginx/binary-arm64/Packages
- 57a82a38556f0e471efa0ead8e6b27ab              513 nginx/binary-arm64/Packages.gz
+ 693eb5a4ef7de83a3d426b10da6ef393              513 nginx/binary-arm64/Packages.gz
 SHA1:
- 55fe0b94c1412d86bfaab079fed8128aa965098e              233 Release
+ 28d3104e3fa810334e93f28659571f438ce8c020              233 Release
  eccc56299495f8d9adbe70999cb966ffeff22bd6              758 nginx/binary-amd64/Packages
- e3ed8ffdfc1c7cb16505f7a0ef2fd04cef8ab94c              513 nginx/binary-amd64/Packages.gz
+ 18d219f95a4937a2e59dad5d4e75aa087941a58a              513 nginx/binary-amd64/Packages.gz
  af333abaf8b02a77408c2f62f048d0fcbfe6e965              758 nginx/binary-arm64/Packages
- 7d3db7edcd26feabffe039029f7259e3c93a06bc              513 nginx/binary-arm64/Packages.gz
+ 9cecac67e1f94e82dec82ad542dda80934e1cfd8              513 nginx/binary-arm64/Packages.gz
 SHA256:
- 249255afc44a60b3979e4e6f0eade7c645f27f97dbaeda7227b2a024bc00fd20              233 Release
+ c35e3b6c4c0497ae7b701e8364fe378731a4834dadde5ebed1124d57847c67ec              233 Release
  c601f5c2b9c769183ca96aa87d96902fe34195c7575d5ff950f61a1e8079b1a7              758 nginx/binary-amd64/Packages
- cf7bf77c2b372927d979effa175c98fc0585dd0edb47716a7e1ddc1fff2b4bcb              513 nginx/binary-amd64/Packages.gz
+ a6a7e386732dfdc039b4654166b8ed89cd5ea4c2d4c10b6e492bcc17c9544f2d              513 nginx/binary-amd64/Packages.gz
  62fd8deb28c60a1e1c2257ea25768797e87f21dbbe3d1401d7f571b5049f02ec              758 nginx/binary-arm64/Packages
- 8e9166e5aa9de37f89bb3310af97c3acd0d80477d901d721d83b69f6f02a66bf              513 nginx/binary-arm64/Packages.gz
+ 2ed6e56a40c657ea0f45d559e39962a09de132482f4af548d4171af724c43d1e              513 nginx/binary-arm64/Packages.gz
 SHA512:
- eaaeb7ef5d71e08d990c408cc10fdad278fe151330b813109cdbbf1bbadec4cf6984acac8208e46f727a0c13c97ff2ddb39cc4b7ab2a17c7b30b502c48f294a4              233 Release
+ 9e82d29e2fec965c33beff655e04e9041f73c6275125475bd0dd7b214a55fe3464e1bccfa8f62894f30dfa65942ae549a9a5ced76ab8d5950c347da4a080c560              233 Release
  688354d39671a9e3e6be1b8f21e6d48a38d11e2d6c603c41ddf8162a8bfec44c747cb3d50454e6bc193c77e48ec5ecd8e52e046fc1ab98d724ef2f41df0eb21e              758 nginx/binary-amd64/Packages
- 2c691b75fd05208123b359de77c8431cbd4dd5b27d4ac5bbf4cee92d9c608e70ff5669b6a6658bcc311154574c85dfe4500d54acbbad8c4ad7ba1876489b5a4b              513 nginx/binary-amd64/Packages.gz
+ 58167bd7847897d4bc34eee8cb059b22b4d0dc4b77cc11e6d1ca2fc2fd0cc80b68678a9e0f9003d343bfcf1fa8f9ce0c4d67416f11ab4d5e2423751b2ccf3237              513 nginx/binary-amd64/Packages.gz
  a62563af8ccef8161200742e51f5b24b061718db6bf16c6f3933115f1896be2477ed0cd5537fa2d66439add7102478045e365be0c03d0bd93473e41fb25c0bd4              758 nginx/binary-arm64/Packages
- 33ad39e1f99cae9c6535af50a671ce77cd9487e57d755fee611f72342b289b4425e87a4aca8c9ba651257780855984c9c3f19acdc89c6a4a80746f83a5f3ea93              513 nginx/binary-arm64/Packages.gz
+ 350d67735224a9b7bdb27f2d92a5b637a91a6e29a712fc15df664abb04a00fbc4b47dcfcc20a89a23f43e5422e94a130f0dd8b4f26083dd418a0fd724442fddc              513 nginx/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQHpqMlX2EIPm6tZPXSpM9OKGJuHQUCaxzlQgAKCRDSpM9OKGJu
-HewdAP4zAK5fuklBsxwOdfaUNV3LMycskHvD1g/5C2EuwI7uQgEA5oQfEIPta5XK
-mahePqQbiTtZQLk0Xz6ed6Xn2JN3FgM=
-=+K2i
+iHUEARYKAB0WIQQHpqMlX2EIPm6tZPXSpM9OKGJuHQUCax42ogAKCRDSpM9OKGJu
+HUAoAQCwxaCx620KqwBu+pNkkEtyiNqsB1NTwTYy2ExQUnN/iQEA6UkifLvFrN+c
+km0t2OzKRzuLb9RHIjYDhnURMa0WRQ0=
+=p2ZM
 -----END PGP SIGNATURE-----
